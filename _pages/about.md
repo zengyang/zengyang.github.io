@@ -110,6 +110,7 @@ redirect_from:
 1. R. Yang, B. Li, J. Wang, **Z. Li***, Y. Hu, Reusing Service Process Fragments with A Consensus Between Service Providers and Users, Chinese Journal of Electronics, 2016, 25(4), pp. 648-657.  (SCI)
 
 **会议论文**
+1. H. Xie, H. Liu, Q. Chen, Z. Zheng, S. Ma, **Z. Li**, Z. Zeng, Y. Chen, X. Su, Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework, in: Proceedings of the Fifteenth International Conference on Learning Representations (ICLR’27), 2027. (Accepted, 人工智能CCF A)
 1. S. Gao, Z. Wang, Y. Zhao, **Z. Li**, Enhancing Edge Microservice Deployment Efficiency with an LLM-empowered Multi-Agent Framework, in: Proceedings of the 32nd International Conference on Neural Information Processing (ICONIP ’25), 2025. (软件工程CCF C)
 1. **Z. Li**, T. Jiang, H. Liu, S. Wang, Sentiment Analysis for Bug Resolution in Multi-language Deep Learning Frameworks, in: Proceedings of the 10th International Conference on Cloud Computing and Big Data Analytics (ICCCBDA’25), 2025, pp. 193-198.
 1. B. Zhang, P. Liang, Q. Feng, Y. Fu, **Z. Li**, Copilot-in-the-Loop: Fixing Code Smells in Copilot-Generated Python Code using Copilot, in: Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering (ASE’24), NIER track, ACM, 2024, pp. 2230-2234. (软件工程CCF A，NIER track)
